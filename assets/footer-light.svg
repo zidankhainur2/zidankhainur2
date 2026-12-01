@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 124" width="1280" height="124" role="img" aria-label="From Orbit to the Abyss — Open for Collaboration">
+  <defs>
+    <clipPath id="footer-clip-light">
+      <rect width="1280" height="124" rx="16" />
+    </clipPath>
+    <linearGradient id="seabed-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eaf2f6" />
+      <stop offset="55%" stop-color="#eef5f3" />
+      <stop offset="100%" stop-color="#f1f3ee" />
+    </linearGradient>
+    <linearGradient id="top-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0e7490" stop-opacity="0.75" />
+      <stop offset="70%" stop-color="#2d6a4f" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#2d6a4f" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .wave-a { animation: driftA 9s ease-in-out infinite; }
+      .wave-b { animation: driftB 12s ease-in-out infinite; }
+      @keyframes driftA {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-28px); }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(24px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footer-clip-light)">
+    <rect width="1280" height="124" fill="url(#seabed-bg)" />
+
+    <path class="wave-a" d="M -60 88 Q 160 54 380 86 T 820 82 T 1340 88 L 1340 130 L -60 130 Z" fill="#0e7490" fill-opacity="0.09" />
+    <path class="wave-b" d="M -60 98 Q 220 72 480 96 T 980 92 T 1340 98 L 1340 130 L -60 130 Z" fill="#2d6a4f" fill-opacity="0.08" />
+
+    <rect x="0" y="0" width="1280" height="2.5" fill="url(#top-bar-light)" />
+
+    <text x="640" y="42" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#0e7490">✦  07 // SEABED — SIGNAL OPEN  ✦</text>
+    <text x="640" y="75" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#151222" letter-spacing="-0.2">From Orbit to the Abyss — Open for Full-Time Roles &amp; Engineering Collaborations</text>
+    <text x="640" y="102" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#355846">zidankhainur2@gmail.com  •  zidankhainur.vercel.app  •  Indonesia</text>
+
+    <rect x="0.75" y="0.75" width="1278.5" height="122.5" rx="15.25" fill="none" stroke="#0e7490" stroke-opacity="0.22" stroke-width="1.5" />
+  </g>
+</svg>

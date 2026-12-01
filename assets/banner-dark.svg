@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Zidan Khainur — Full-Stack and Backend Engineer Banner">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect width="1280" height="360" rx="18" />
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070510" />
+      <stop offset="52%" stop-color="#100a1d" />
+      <stop offset="100%" stop-color="#1e1136" />
+    </linearGradient>
+
+    <radialGradient id="nebula-purple" cx="79%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#4a2556" stop-opacity="0.48" />
+      <stop offset="50%" stop-color="#261940" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebula-teal" cx="14%" cy="92%" r="36%">
+      <stop offset="0%" stop-color="#094074" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#050d38" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="planet-grad" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#b9a8c4" />
+      <stop offset="18%" stop-color="#7c6890" />
+      <stop offset="44%" stop-color="#443152" />
+      <stop offset="72%" stop-color="#1f142e" />
+      <stop offset="100%" stop-color="#090612" />
+    </radialGradient>
+
+    <radialGradient id="planet-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#9c72b4" stop-opacity="0.18" />
+      <stop offset="80%" stop-color="#ddf7bb" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1136" stop-opacity="0" />
+      <stop offset="22%" stop-color="#ddf7bb" stop-opacity="0.95" />
+      <stop offset="62%" stop-color="#a2e2df" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#094074" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ring-front-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8e799f" stop-opacity="0.35" />
+      <stop offset="45%" stop-color="#ddf7bb" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#a2e2df" stop-opacity="0.45" />
+    </linearGradient>
+
+    <filter id="glow-lime" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 5.6s ease-in-out 1.4s infinite; }
+      .twinkle-c { animation: twinkle 3.6s ease-in-out 2.2s infinite; }
+      .pulse-dot { animation: pulse 2.6s ease-in-out infinite; }
+      .float-planet { animation: floatY 7s ease-in-out infinite; }
+      .float-sat { animation: floatSat 5.5s ease-in-out infinite; }
+      .float-moon { animation: floatMoon 6.4s ease-in-out infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes floatSat {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(8px, -5px); }
+      }
+      @keyframes floatMoon {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-7px, 5px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Deep cosmic background -->
+    <rect width="1280" height="360" fill="url(#bg-grad)" />
+    <rect width="1280" height="360" fill="url(#nebula-purple)" />
+    <rect width="1280" height="360" fill="url(#nebula-teal)" />
+
+    <!-- Subtle coordinate grid lines -->
+    <g stroke="#f4f0e9" stroke-opacity="0.045" stroke-width="1">
+      <line x1="0" y1="90" x2="1280" y2="90" />
+      <line x1="0" y1="270" x2="1280" y2="270" />
+      <line x1="808" y1="0" x2="808" y2="360" />
+      <line x1="1035" y1="0" x2="1035" y2="360" />
+    </g>
+
+    <!-- Twinkling starfield -->
+    <g fill="#f4f0e9">
+      <circle cx="670" cy="48" r="1.2" class="twinkle-a" />
+      <circle cx="742" cy="112" r="1.5" class="twinkle-b" />
+      <circle cx="828" cy="64" r="1.4" class="twinkle-c" />
+      <circle cx="888" cy="36" r="1.1" class="twinkle-a" />
+      <circle cx="940" cy="82" r="1.3" class="twinkle-b" />
+      <circle cx="1144" cy="54" r="1.6" class="twinkle-a" />
+      <circle cx="1212" cy="96" r="1.2" class="twinkle-c" />
+      <circle cx="1244" cy="186" r="1.5" class="twinkle-b" />
+      <circle cx="1186" cy="284" r="1.3" class="twinkle-a" />
+      <circle cx="912" cy="298" r="1.4" class="twinkle-c" />
+      <circle cx="822" cy="242" r="1.1" class="twinkle-b" />
+      <circle cx="774" cy="316" r="1.2" class="twinkle-a" />
+      <circle cx="614" cy="28" r="1.0" class="twinkle-c" />
+    </g>
+    <g fill="#ddf7bb">
+      <circle cx="860" cy="128" r="1.6" class="twinkle-b" />
+      <circle cx="1166" cy="138" r="1.5" class="twinkle-a" />
+      <circle cx="964" cy="322" r="1.3" class="twinkle-c" />
+    </g>
+    <g fill="#a2e2df">
+      <circle cx="792" cy="176" r="1.3" class="twinkle-a" />
+      <circle cx="1220" cy="246" r="1.5" class="twinkle-b" />
+    </g>
+
+    <!-- Orbital Planet Illustration (Right Zone) -->
+    <g class="float-planet">
+      <!-- Ambient Halo -->
+      <circle cx="1035" cy="184" r="142" fill="url(#planet-halo)" />
+
+      <!-- Outer dashed orbital guide -->
+      <ellipse cx="1035" cy="184" rx="224" ry="86" fill="none" stroke="#6f5d82" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="4 6" transform="rotate(-24 1035 184)" />
+
+      <!-- Back half of main orbital ring (behind planet) -->
+      <g transform="rotate(-24 1035 184)">
+        <path d="M 851 184 A 184 66 0 0 1 1219 184" fill="none" stroke="#8e799f" stroke-opacity="0.48" stroke-width="1.6" />
+        <path d="M 835 184 A 200 74 0 0 1 1235 184" fill="none" stroke="#554160" stroke-opacity="0.36" stroke-width="1" />
+      </g>
+
+      <!-- Planet sphere -->
+      <circle cx="1035" cy="184" r="88" fill="url(#planet-grad)" />
+      <!-- Subtle crescent rim light -->
+      <path d="M 970 124 A 88 88 0 0 1 1084 110" fill="none" stroke="#ddf7bb" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round" />
+      <!-- Delicate latitude contour -->
+      <ellipse cx="1035" cy="184" rx="87" ry="26" fill="none" stroke="#c0bacd" stroke-opacity="0.12" stroke-width="1" transform="rotate(-24 1035 184)" />
+
+      <!-- Front half of main orbital ring (in front of planet) -->
+      <g transform="rotate(-24 1035 184)">
+        <path d="M 851 184 A 184 66 0 0 0 1219 184" fill="none" stroke="url(#ring-front-grad)" stroke-width="2" />
+        <path d="M 835 184 A 200 74 0 0 0 1235 184" fill="none" stroke="#8e799f" stroke-opacity="0.38" stroke-width="1" />
+      </g>
+
+      <!-- Glowing Orbital Satellite Dot (#ddf7bb) -->
+      <g class="float-sat" filter="url(#glow-lime)">
+        <circle cx="888" cy="264" r="6.5" fill="#ddf7bb" />
+        <circle cx="888" cy="264" r="12" fill="none" stroke="#ddf7bb" stroke-opacity="0.4" stroke-width="1" />
+      </g>
+
+      <!-- Secondary Bioluminescent Micro-Moon (#a2e2df) -->
+      <g class="float-moon" filter="url(#glow-soft)">
+        <circle cx="1194" cy="108" r="4.5" fill="#a2e2df" />
+        <circle cx="1194" cy="108" r="9" fill="none" stroke="#a2e2df" stroke-opacity="0.35" stroke-width="1" />
+      </g>
+    </g>
+
+    <!-- Left Editorial Content Zone -->
+    <!-- ZK Monogram Emblem (adapted from portfolio icon.svg) -->
+    <g transform="translate(56, 42)">
+      <rect width="40" height="40" rx="10" fill="#130d24" stroke="#ddf7bb" stroke-opacity="0.55" stroke-width="1.4" />
+      <g transform="scale(0.625)">
+        <path d="M13 21h21L13 43h21m7-29v29m14-22L41 33l14 10" fill="none" stroke="#ddf7bb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Eyebrow Label -->
+    <text x="112" y="67" class="mono" font-size="13" font-weight="600" letter-spacing="2.2" fill="#ddf7bb">✦  01 // ORBIT  —  FULL-STACK &amp; BACKEND ENGINEER</text>
+    <line x1="572" y1="62" x2="736" y2="62" stroke="#ddf7bb" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Main Hero Display Name -->
+    <text x="56" y="156" class="sans" font-size="60" font-weight="900" letter-spacing="-1.6">
+      <tspan fill="#f4f0e9">ZIDAN </tspan><tspan fill="#ddf7bb">KHAINUR</tspan><tspan fill="#a2e2df">.</tspan>
+    </text>
+
+    <!-- Engineering Subtitle -->
+    <text x="56" y="200" class="sans" font-size="18.5" font-weight="400" fill="#c9c3d8">Building resilient enterprise backends, AI-powered web platforms,</text>
+    <text x="56" y="227" class="sans" font-size="18.5" font-weight="400" fill="#c9c3d8">and interactive digital products — from orbit to the abyss.</text>
+
+    <!-- Status & Metadata Pills -->
+    <g transform="translate(56, 260)">
+      <!-- Active Status Pill -->
+      <rect x="0" y="0" width="294" height="36" rx="18" fill="#17102a" stroke="#ddf7bb" stroke-opacity="0.45" stroke-width="1.2" />
+      <circle cx="19" cy="18" r="4.2" fill="#ddf7bb" class="pulse-dot" filter="url(#glow-soft)" />
+      <text x="33" y="22.5" class="mono" font-size="12" font-weight="600" fill="#f4f0e9" letter-spacing="0.3">Backend Engineer Intern @ XLSMART</text>
+
+      <!-- Credentials Pill -->
+      <rect x="308" y="0" width="234" height="36" rx="18" fill="#121c38" stroke="#a2e2df" stroke-opacity="0.4" stroke-width="1.2" />
+      <text x="425" y="22.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#a2e2df" letter-spacing="0.4">2× SINTA 3 • BNSP Certified</text>
+
+      <!-- Location Pill -->
+      <rect x="556" y="0" width="118" height="36" rx="18" fill="#161124" stroke="#f4f0e9" stroke-opacity="0.2" stroke-width="1" />
+      <text x="615" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#c0bacd" letter-spacing="0.8">ID // UTC+7</text>
+    </g>
+
+    <!-- Right Edge Telemetry Microcopy -->
+    <text x="1232" y="48" text-anchor="end" class="mono" font-size="11" letter-spacing="1.8" fill="#a8a1b8">ALT +10,000 KM  //  ORBIT</text>
+    <text x="1232" y="330" text-anchor="end" class="mono" font-size="11" letter-spacing="1.8" fill="#a8a1b8">JAVA • GO • NEXT.JS • AI</text>
+    <text x="56" y="330" class="mono" font-size="11" letter-spacing="1.6" fill="#8f86a6">AHMAD FAUZIDAN YAHYA KHAINUR  //  @ZIDANKHAINUR2</text>
+
+    <!-- Bottom Narrative Gradient Bar -->
+    <rect x="0" y="357" width="1280" height="3" fill="url(#accent-bar)" />
+
+    <!-- Outer Crisp Hairline Frame -->
+    <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="17.25" fill="none" stroke="#f4f0e9" stroke-opacity="0.14" stroke-width="1.5" />
+  </g>
+</svg>

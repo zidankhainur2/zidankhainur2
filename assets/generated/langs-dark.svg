@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 232" width="600" height="232" role="img" aria-label="Top Languages Distribution for zidankhainur2">
+  <defs>
+    <linearGradient id="lg-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070510" />
+      <stop offset="100%" stop-color="#170e2b" />
+    </linearGradient>
+    <linearGradient id="lg-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a2e2df" />
+      <stop offset="100%" stop-color="#ddf7bb" />
+    </linearGradient>
+    <clipPath id="stack-clip-dark">
+      <rect x="24" y="74" width="552" height="12" rx="6" />
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect width="600" height="232" rx="14" fill="url(#lg-bg-dark)" />
+  <rect x="24" y="0" width="96" height="2.5" rx="1.25" fill="url(#lg-bar-dark)" />
+
+  <!-- Header -->
+  <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#a2e2df">✦  LANGUAGE SPECTRUM</text>
+  <text x="576" y="30" text-anchor="end" class="mono" font-size="10" letter-spacing="0.8" fill="#a9a1bc">BYTE-WEIGHTED</text>
+  <text x="24" y="56" class="sans" font-size="18.5" font-weight="800" fill="#f4f0e9">Most Used Languages</text>
+  <text x="576" y="55" text-anchor="end" class="mono" font-size="11" fill="#ddf7bb">13 LANGUAGES DETECTED</text>
+
+  <!-- Stacked Language Progress Bar -->
+  <rect x="24" y="74" width="552" height="12" rx="6" fill="#1d1533" />
+  <g clip-path="url(#stack-clip-dark)">
+    <rect x="24" y="74" width="319" height="12" fill="#3178c6" />
+    <rect x="343" y="74" width="77" height="12" fill="#00add8" />
+    <rect x="420" y="74" width="57" height="12" fill="#5391fe" />
+    <rect x="477" y="74" width="41" height="12" fill="#f1e05a" />
+    <rect x="518" y="74" width="38" height="12" fill="#3572a5" />
+    <rect x="556" y="74" width="20" height="12" fill="#a855f7" />
+  </g>
+
+  <!-- 2x3 Language Legend -->
+  
+    <g transform="translate(24, 104)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#3178c6" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">TypeScript</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">55.7%</text>
+    </g>
+    <g transform="translate(312, 104)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#00add8" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">Go</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">13.4%</text>
+    </g>
+    <g transform="translate(24, 134)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#5391fe" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">PowerShell</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">9.9%</text>
+    </g>
+    <g transform="translate(312, 134)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#f1e05a" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">JavaScript</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">7.1%</text>
+    </g>
+    <g transform="translate(24, 164)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#3572a5" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">Python</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">6.6%</text>
+    </g>
+    <g transform="translate(312, 164)">
+      <rect width="264" height="24" rx="6" fill="#120c22" stroke="rgba(244, 240, 233, 0.12)" stroke-width="1" />
+      <circle cx="13" cy="12" r="4.5" fill="#a855f7" />
+      <text x="26" y="16" class="sans" font-size="12.5" font-weight="600" fill="#f4f0e9">CSS</text>
+      <text x="252" y="16" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a9a1bc">3.6%</text>
+    </g>
+
+  <!-- Footer Strip -->
+  <line x1="24" y1="201" x2="576" y2="201" stroke="rgba(244, 240, 233, 0.1)" stroke-width="1" />
+  <text x="24" y="220" class="mono" font-size="10" fill="#a9a1bc">ACROSS PUBLIC NON-FORK REPOSITORIES  •  AUTO-UPDATED DAILY</text>
+
+  <rect x="0.75" y="0.75" width="598.5" height="230.5" rx="13.25" fill="none" stroke="rgba(244, 240, 233, 0.14)" stroke-width="1.5" />
+</svg>
