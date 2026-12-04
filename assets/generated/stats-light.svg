@@ -19,7 +19,7 @@
 
   <!-- Header -->
   <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#2d6a4f">✦  GITHUB TELEMETRY</text>
-  <text x="576" y="30" text-anchor="end" class="mono" font-size="10" letter-spacing="0.8" fill="#5b5370">SYNCED 2026-12-02</text>
+  <text x="576" y="30" text-anchor="end" class="mono" font-size="10" letter-spacing="0.8" fill="#5b5370">SYNCED 2026-12-04</text>
   <text x="24" y="56" class="sans" font-size="18.5" font-weight="800" fill="#151222">Engineering Overview</text>
   <text x="576" y="55" text-anchor="end" class="mono" font-size="11" fill="#0e7490">@zidankhainur2 • SINCE 2022</text>
 
