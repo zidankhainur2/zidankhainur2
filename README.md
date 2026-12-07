@@ -32,9 +32,6 @@
   <a href="mailto:zidankhainur2@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-3B2C7A?style=for-the-badge&logo=gmail&logoColor=FFD23F" alt="Email" />
   </a>
-  <a href="https://wa.me/6282213027974" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/WHATSAPP-15112B?style=for-the-badge&logo=whatsapp&logoColor=A996FF" alt="WhatsApp" />
-  </a>
   <a href="https://www.instagram.com/zidankhainur/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/INSTAGRAM-4A3896?style=for-the-badge&logo=instagram&logoColor=FF8FB8" alt="Instagram" />
   </a>
