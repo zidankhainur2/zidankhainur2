@@ -72,8 +72,8 @@
       <rect x="0" y="3" width="270" height="52" rx="12" fill="#15112B" />
       <rect x="0" y="0" width="270" height="52" rx="12" fill="#FFFDF6" stroke="#15112B" stroke-width="2" />
       <circle cx="18" cy="18" r="3.8" fill="#FFD23F" stroke="#15112B" stroke-width="1" />
-      <text x="28" y="21.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#5B5670">ACTIVE LANGUAGES</text>
-      <text x="16" y="43.5" class="display" font-size="21" font-weight="800" fill="#15112B">13</text>
+      <text x="28" y="21.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#5B5670">CONTRIBUTIONS (1Y)</text>
+      <text x="16" y="43.5" class="display" font-size="21" font-weight="800" fill="#15112B">97</text>
     </g>
 
     <!-- Footer Strip -->
