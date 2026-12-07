@@ -1,64 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Zidan Khainur — Full-Stack and Backend Engineer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 412" width="1280" height="412" role="img" aria-label="Zidan Khainur — Fullstack Web Developer @ XLSMART">
   <defs>
-    <clipPath id="banner-clip">
-      <rect width="1280" height="360" rx="18" />
+    <clipPath id="hero-clip-dark">
+      <rect x="4" y="4" width="1272" height="394" rx="24" />
     </clipPath>
 
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070510" />
-      <stop offset="52%" stop-color="#100a1d" />
-      <stop offset="100%" stop-color="#1e1136" />
+    <linearGradient id="night-sky-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E0B22" />
+      <stop offset="45%" stop-color="#1D1745" />
+      <stop offset="82%" stop-color="#3B2C7A" />
+      <stop offset="100%" stop-color="#5B44A8" />
     </linearGradient>
 
-    <radialGradient id="nebula-purple" cx="79%" cy="48%" r="44%">
-      <stop offset="0%" stop-color="#4a2556" stop-opacity="0.48" />
-      <stop offset="50%" stop-color="#261940" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
+    <radialGradient id="moon-grad-dark" cx="38%" cy="34%" r="70%">
+      <stop offset="0%" stop-color="#FFFDF6" />
+      <stop offset="45%" stop-color="#FFF6E5" />
+      <stop offset="100%" stop-color="#F4E2BC" />
     </radialGradient>
 
-    <radialGradient id="nebula-teal" cx="14%" cy="92%" r="36%">
-      <stop offset="0%" stop-color="#094074" stop-opacity="0.34" />
-      <stop offset="60%" stop-color="#050d38" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
+    <radialGradient id="cat-fur-dark" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#34304A" />
+      <stop offset="55%" stop-color="#16141F" />
+      <stop offset="100%" stop-color="#0D0C12" />
     </radialGradient>
 
-    <radialGradient id="planet-grad" cx="32%" cy="28%" r="72%">
-      <stop offset="0%" stop-color="#b9a8c4" />
-      <stop offset="18%" stop-color="#7c6890" />
-      <stop offset="44%" stop-color="#443152" />
-      <stop offset="72%" stop-color="#1f142e" />
-      <stop offset="100%" stop-color="#090612" />
-    </radialGradient>
-
-    <radialGradient id="planet-halo" cx="50%" cy="50%" r="50%">
-      <stop offset="55%" stop-color="#9c72b4" stop-opacity="0.18" />
-      <stop offset="80%" stop-color="#ddf7bb" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#070510" stop-opacity="0" />
-    </radialGradient>
-
-    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1e1136" stop-opacity="0" />
-      <stop offset="22%" stop-color="#ddf7bb" stop-opacity="0.95" />
-      <stop offset="62%" stop-color="#a2e2df" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#094074" stop-opacity="0" />
+    <linearGradient id="shoot-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF6E5" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FFF6E5" stop-opacity="1" />
     </linearGradient>
 
-    <linearGradient id="ring-front-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8e799f" stop-opacity="0.35" />
-      <stop offset="45%" stop-color="#ddf7bb" stop-opacity="0.82" />
-      <stop offset="100%" stop-color="#a2e2df" stop-opacity="0.45" />
+    <linearGradient id="key-yellow-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE27A" />
+      <stop offset="100%" stop-color="#FFD23F" />
     </linearGradient>
 
-    <filter id="glow-lime" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <linearGradient id="key-cream-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF6" />
+      <stop offset="100%" stop-color="#F1E8FF" />
+    </linearGradient>
 
-    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
+    <linearGradient id="key-pink-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB2CE" />
+      <stop offset="100%" stop-color="#FF8FB8" />
+    </linearGradient>
+
+    <filter id="moon-glow-dark" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="20" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -66,165 +52,227 @@
     </filter>
 
     <style>
-      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
-      .twinkle-b { animation: twinkle 5.6s ease-in-out 1.4s infinite; }
-      .twinkle-c { animation: twinkle 3.6s ease-in-out 2.2s infinite; }
-      .pulse-dot { animation: pulse 2.6s ease-in-out infinite; }
-      .float-planet { animation: floatY 7s ease-in-out infinite; }
-      .float-sat { animation: floatSat 5.5s ease-in-out infinite; }
-      .float-moon { animation: floatMoon 6.4s ease-in-out infinite; }
+      .display { font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-weight: 900; }
+      .hand { font-family: 'Segoe Print', 'Comic Sans MS', 'Bradley Hand', 'Chalkboard SE', cursive; font-style: italic; font-weight: 700; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      .twinkle-1 { animation: twinkle 3.0s ease-in-out 0s infinite; }
+      .twinkle-2 { animation: twinkle 3.4s ease-in-out 0.8s infinite; }
+      .twinkle-3 { animation: twinkle 2.8s ease-in-out 1.6s infinite; }
+      .twinkle-4 { animation: twinkle 3.8s ease-in-out 2.1s infinite; }
+      .twinkle-5 { animation: twinkle 3.2s ease-in-out 0.4s infinite; }
+      .twinkle-6 { animation: twinkle 3.6s ease-in-out 1.2s infinite; }
+
+      .shoot { animation: shoot 7s ease-in infinite; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+
+      .tail {
+        transform-box: view-box;
+        transform-origin: 166px 252px;
+        animation: swish 2.8s ease-in-out infinite;
+      }
+      .twitch {
+        transform-box: view-box;
+        transform-origin: 160px 62px;
+        animation: twitch 5s ease-in-out infinite;
+      }
+      .blink {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blink 4.5s infinite;
+      }
+
       @keyframes twinkle {
         0%, 100% { opacity: 0.25; }
-        50% { opacity: 0.95; }
+        50% { opacity: 1; }
+      }
+      @keyframes shoot {
+        0% { transform: translate(0px, 0px) rotate(18deg); opacity: 0; }
+        2% { opacity: 1; }
+        13% { transform: translate(380px, 125px) rotate(18deg); opacity: 0; }
+        100% { transform: translate(380px, 125px) rotate(18deg); opacity: 0; }
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.35; }
       }
-      @keyframes floatY {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
+      @keyframes swish {
+        0%, 100% { transform: rotate(-7deg); }
+        50% { transform: rotate(11deg); }
       }
-      @keyframes floatSat {
-        0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(8px, -5px); }
+      @keyframes twitch {
+        0%, 88%, 100% { transform: rotate(0deg); }
+        91% { transform: rotate(-14deg); }
+        94% { transform: rotate(5deg); }
       }
-      @keyframes floatMoon {
-        0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(-7px, 5px); }
+      @keyframes blink {
+        0%, 94%, 100% { transform: scaleY(1); }
+        97% { transform: scaleY(0.08); }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#banner-clip)">
-    <!-- Deep cosmic background -->
-    <rect width="1280" height="360" fill="url(#bg-grad)" />
-    <rect width="1280" height="360" fill="url(#nebula-purple)" />
-    <rect width="1280" height="360" fill="url(#nebula-teal)" />
+  <!-- Tactile Lavender Offset Shadow (Dark GitHub Canvas Pop) -->
+  <rect x="4" y="12" width="1272" height="396" rx="24" fill="#A996FF" />
 
-    <!-- Subtle coordinate grid lines -->
-    <g stroke="#f4f0e9" stroke-opacity="0.045" stroke-width="1">
-      <line x1="0" y1="90" x2="1280" y2="90" />
-      <line x1="0" y1="270" x2="1280" y2="270" />
-      <line x1="808" y1="0" x2="808" y2="360" />
-      <line x1="1035" y1="0" x2="1035" y2="360" />
+  <g clip-path="url(#hero-clip-dark)">
+    <!-- Night Rooftop Sky Gradient -->
+    <rect x="4" y="4" width="1272" height="394" fill="url(#night-sky-dark)" />
+
+    <!-- Twinkling Four-Point Stars -->
+    <g text-anchor="middle">
+      <text x="68" y="54" font-size="18" fill="#FFD23F" class="twinkle-1">✦</text>
+      <text x="278" y="42" font-size="13" fill="#FFF6E5" class="twinkle-2">✦</text>
+      <text x="488" y="72" font-size="21" fill="#FFD23F" class="twinkle-3">✦</text>
+      <text x="646" y="44" font-size="12" fill="#FFF6E5" class="twinkle-4">✦</text>
+      <text x="724" y="138" font-size="16" fill="#A996FF" class="twinkle-5">✦</text>
+      <text x="1216" y="62" font-size="18" fill="#FFF6E5" class="twinkle-6">✦</text>
+      <text x="582" y="218" font-size="13" fill="#FFF6E5" class="twinkle-2">✦</text>
+      <text x="692" y="264" font-size="15" fill="#A996FF" class="twinkle-5">✦</text>
+      <text x="1194" y="216" font-size="14" fill="#FFD23F" class="twinkle-3">✦</text>
     </g>
 
-    <!-- Twinkling starfield -->
-    <g fill="#f4f0e9">
-      <circle cx="670" cy="48" r="1.2" class="twinkle-a" />
-      <circle cx="742" cy="112" r="1.5" class="twinkle-b" />
-      <circle cx="828" cy="64" r="1.4" class="twinkle-c" />
-      <circle cx="888" cy="36" r="1.1" class="twinkle-a" />
-      <circle cx="940" cy="82" r="1.3" class="twinkle-b" />
-      <circle cx="1144" cy="54" r="1.6" class="twinkle-a" />
-      <circle cx="1212" cy="96" r="1.2" class="twinkle-c" />
-      <circle cx="1244" cy="186" r="1.5" class="twinkle-b" />
-      <circle cx="1186" cy="284" r="1.3" class="twinkle-a" />
-      <circle cx="912" cy="298" r="1.4" class="twinkle-c" />
-      <circle cx="822" cy="242" r="1.1" class="twinkle-b" />
-      <circle cx="774" cy="316" r="1.2" class="twinkle-a" />
-      <circle cx="614" cy="28" r="1.0" class="twinkle-c" />
-    </g>
-    <g fill="#ddf7bb">
-      <circle cx="860" cy="128" r="1.6" class="twinkle-b" />
-      <circle cx="1166" cy="138" r="1.5" class="twinkle-a" />
-      <circle cx="964" cy="322" r="1.3" class="twinkle-c" />
-    </g>
-    <g fill="#a2e2df">
-      <circle cx="792" cy="176" r="1.3" class="twinkle-a" />
-      <circle cx="1220" cy="246" r="1.5" class="twinkle-b" />
+    <!-- Shooting Star -->
+    <g transform="translate(150, 34)">
+      <rect x="0" y="0" width="120" height="2.4" rx="1.2" fill="url(#shoot-grad-dark)" class="shoot" />
     </g>
 
-    <!-- Orbital Planet Illustration (Right Zone) -->
-    <g class="float-planet">
-      <!-- Ambient Halo -->
-      <circle cx="1035" cy="184" r="142" fill="url(#planet-halo)" />
+    <!-- Full Moon & Halos behind Rooftop Cat -->
+    <g>
+      <circle cx="1018" cy="184" r="154" fill="#FFF6E5" fill-opacity="0.045" />
+      <circle cx="1018" cy="184" r="132" fill="#FFF6E5" fill-opacity="0.07" />
+      <circle cx="1018" cy="184" r="112" fill="url(#moon-grad-dark)" filter="url(#moon-glow-dark)" />
+      <!-- Moon Craters -->
+      <circle cx="956" cy="128" r="15" fill="#F0DCB0" />
+      <circle cx="1084" cy="118" r="9.5" fill="#F0DCB0" />
+      <circle cx="1076" cy="212" r="12" fill="#F0DCB0" />
+    </g>
 
-      <!-- Outer dashed orbital guide -->
-      <ellipse cx="1035" cy="184" rx="224" ry="86" fill="none" stroke="#6f5d82" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="4 6" transform="rotate(-24 1035 184)" />
+    <!-- City Skyline Silhouette (adapted from HeroSection.tsx) -->
+    <g transform="translate(0, 294) scale(0.889, 0.68)">
+      <path d="M0 160 V112 H60 V94 L90 74 L120 94 V112 H170 V86 H240 V116 H300 V88 L340 66 L380 88 V116 H440 V96 H530 V120 H590 V78 L630 50 L670 78 V116 H730 V90 H810 V64 H880 V98 H940 V42 L985 12 L1030 42 V98 H1090 V74 H1160 V102 H1220 V56 L1260 26 L1300 56 V100 H1360 V80 H1440 V160 Z" fill="#0D0C12" />
+      <rect x="84" y="102" width="12" height="14" rx="2" fill="#FFD23F" />
+      <rect x="200" y="98" width="12" height="14" rx="2" fill="#FFD23F" />
+      <rect x="334" y="96" width="12" height="14" rx="2" fill="#A996FF" />
+      <rect x="480" y="108" width="12" height="14" rx="2" fill="#FFD23F" />
+      <rect x="624" y="88" width="12" height="16" rx="2" fill="#FFD23F" />
+      <rect x="768" y="104" width="12" height="14" rx="2" fill="#FFD23F" />
+      <rect x="842" y="80" width="12" height="14" rx="2" fill="#A996FF" />
+      <rect x="1116" y="90" width="12" height="14" rx="2" fill="#FFD23F" />
+      <rect x="1254" y="70" width="12" height="16" rx="2" fill="#A996FF" />
+      <rect x="1394" y="96" width="12" height="14" rx="2" fill="#FFD23F" />
+    </g>
 
-      <!-- Back half of main orbital ring (behind planet) -->
-      <g transform="rotate(-24 1035 184)">
-        <path d="M 851 184 A 184 66 0 0 1 1219 184" fill="none" stroke="#8e799f" stroke-opacity="0.48" stroke-width="1.6" />
-        <path d="M 835 184 A 200 74 0 0 1 1235 184" fill="none" stroke="#554160" stroke-opacity="0.36" stroke-width="1" />
+    <!-- Rooftop Parapet beneath Cat -->
+    <g>
+      <rect x="900" y="310" width="236" height="92" rx="8" fill="#0D0C12" />
+      <rect x="944" y="336" width="32" height="24" rx="4" fill="#FFD23F" />
+      <rect x="1002" y="336" width="32" height="24" rx="4" fill="#2A2540" />
+      <rect x="1060" y="336" width="32" height="24" rx="4" fill="#A996FF" />
+    </g>
+
+    <!-- Rooftop Black Cat Mascot (exact geometry from RooftopCat.tsx) -->
+    <g transform="translate(904, 72) scale(0.92)">
+      <path class="tail" d="M166 252 C214 258 238 222 224 186 C216 166 198 162 192 176" fill="none" stroke="#0D0C12" stroke-width="18" stroke-linecap="round" />
+      <path d="M64 264 C44 222 56 160 98 138 C110 132 130 132 142 138 C184 160 196 222 176 264 Q120 274 64 264 Z" fill="url(#cat-fur-dark)" />
+      <!-- Left Ear -->
+      <path d="M54 86 L58 18 L108 50 Z" fill="#0D0C12" stroke="#0D0C12" stroke-width="10" stroke-linejoin="round" />
+      <path d="M66 72 L68 36 L94 54 Z" fill="#FF8FB8" />
+      <!-- Right Twitching Ear -->
+      <g class="twitch">
+        <path d="M186 86 L182 18 L132 50 Z" fill="#0D0C12" stroke="#0D0C12" stroke-width="10" stroke-linejoin="round" />
+        <path d="M174 72 L172 36 L146 54 Z" fill="#FF8FB8" />
       </g>
-
-      <!-- Planet sphere -->
-      <circle cx="1035" cy="184" r="88" fill="url(#planet-grad)" />
-      <!-- Subtle crescent rim light -->
-      <path d="M 970 124 A 88 88 0 0 1 1084 110" fill="none" stroke="#ddf7bb" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round" />
-      <!-- Delicate latitude contour -->
-      <ellipse cx="1035" cy="184" rx="87" ry="26" fill="none" stroke="#c0bacd" stroke-opacity="0.12" stroke-width="1" transform="rotate(-24 1035 184)" />
-
-      <!-- Front half of main orbital ring (in front of planet) -->
-      <g transform="rotate(-24 1035 184)">
-        <path d="M 851 184 A 184 66 0 0 0 1219 184" fill="none" stroke="url(#ring-front-grad)" stroke-width="2" />
-        <path d="M 835 184 A 200 74 0 0 0 1235 184" fill="none" stroke="#8e799f" stroke-opacity="0.38" stroke-width="1" />
+      <!-- Head -->
+      <ellipse cx="120" cy="105" rx="72" ry="62" fill="url(#cat-fur-dark)" />
+      <!-- Eye Glows -->
+      <circle cx="92" cy="104" r="27" fill="#FFD23F" opacity="0.16" />
+      <circle cx="148" cy="104" r="27" fill="#FFD23F" opacity="0.16" />
+      <!-- Blinking Golden Eyes -->
+      <g class="blink">
+        <circle cx="92" cy="104" r="19" fill="#FFD23F" />
+        <ellipse cx="90" cy="104" rx="5" ry="13" fill="#0D0C12" />
+        <circle cx="148" cy="104" r="19" fill="#FFD23F" />
+        <ellipse cx="146" cy="104" rx="5" ry="13" fill="#0D0C12" />
+        <circle cx="85" cy="96" r="4" fill="#FFFFFF" opacity="0.9" />
+        <circle cx="141" cy="96" r="4" fill="#FFFFFF" opacity="0.9" />
       </g>
-
-      <!-- Glowing Orbital Satellite Dot (#ddf7bb) -->
-      <g class="float-sat" filter="url(#glow-lime)">
-        <circle cx="888" cy="264" r="6.5" fill="#ddf7bb" />
-        <circle cx="888" cy="264" r="12" fill="none" stroke="#ddf7bb" stroke-opacity="0.4" stroke-width="1" />
-      </g>
-
-      <!-- Secondary Bioluminescent Micro-Moon (#a2e2df) -->
-      <g class="float-moon" filter="url(#glow-soft)">
-        <circle cx="1194" cy="108" r="4.5" fill="#a2e2df" />
-        <circle cx="1194" cy="108" r="9" fill="none" stroke="#a2e2df" stroke-opacity="0.35" stroke-width="1" />
-      </g>
+      <!-- Cheeks & Nose -->
+      <ellipse cx="76" cy="132" rx="10" ry="6" fill="#FF8FB8" opacity="0.45" />
+      <ellipse cx="164" cy="132" rx="10" ry="6" fill="#FF8FB8" opacity="0.45" />
+      <path d="M113 126 L127 126 L120 134 Z" fill="#FF8FB8" />
+      <path d="M108 139 Q114 145 120 137 Q126 145 132 139" fill="none" stroke="#5B5378" stroke-width="2.5" stroke-linecap="round" />
+      <!-- Lavender Whiskers -->
+      <path d="M68 122 L30 114 M68 130 L28 132" stroke="#A996FF" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+      <path d="M172 122 L210 114 M172 130 L212 132" stroke="#A996FF" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+      <!-- Lavender Collar & Yellow </> Tag -->
+      <path d="M84 160 Q120 176 156 160" fill="none" stroke="#A996FF" stroke-width="9" stroke-linecap="round" />
+      <circle cx="120" cy="178" r="11" fill="#FFD23F" stroke="#15112B" stroke-width="2.5" />
+      <text x="120" y="181.5" text-anchor="middle" class="mono" font-weight="700" font-size="8" fill="#15112B">&lt;/&gt;</text>
+      <!-- Paws -->
+      <ellipse cx="98" cy="262" rx="20" ry="12" fill="#16141F" />
+      <ellipse cx="142" cy="262" rx="20" ry="12" fill="#16141F" />
+      <path d="M92 256 V266 M104 256 V266 M136 256 V266 M148 256 V266" stroke="#3A3550" stroke-width="2" stroke-linecap="round" />
     </g>
 
-    <!-- Left Editorial Content Zone -->
-    <!-- ZK Monogram Emblem (adapted from portfolio icon.svg) -->
-    <g transform="translate(56, 42)">
-      <rect width="40" height="40" rx="10" fill="#130d24" stroke="#ddf7bb" stroke-opacity="0.55" stroke-width="1.4" />
-      <g transform="scale(0.625)">
-        <path d="M13 21h21L13 43h21m7-29v29m14-22L41 33l14 10" fill="none" stroke="#ddf7bb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
-      </g>
+    <!-- Cat Speech Bubble ("i hunt bugs. for fun.") -->
+    <g transform="translate(744, 34) rotate(-3)">
+      <path d="M 20 4 H 198 A 20 20 0 0 1 218 24 V 30 A 20 20 0 0 1 198 50 H 164 L 154 62 L 142 50 H 20 A 20 20 0 0 1 0 30 V 24 A 20 20 0 0 1 20 4 Z" fill="#A996FF" />
+      <path d="M 20 0 H 198 A 20 20 0 0 1 218 20 V 26 A 20 20 0 0 1 198 46 H 164 L 154 58 L 142 46 H 20 A 20 20 0 0 1 0 26 V 20 A 20 20 0 0 1 20 0 Z" fill="#FFF6E5" stroke="#15112B" stroke-width="2.5" stroke-linejoin="round" />
+      <text x="109" y="29" text-anchor="middle" class="hand" font-size="17" fill="#15112B">i hunt bugs. for fun.</text>
     </g>
 
-    <!-- Eyebrow Label -->
-    <text x="112" y="67" class="mono" font-size="13" font-weight="600" letter-spacing="2.2" fill="#ddf7bb">✦  01 // ORBIT  —  FULL-STACK &amp; BACKEND ENGINEER</text>
-    <line x1="572" y1="62" x2="736" y2="62" stroke="#ddf7bb" stroke-opacity="0.28" stroke-width="1" />
-
-    <!-- Main Hero Display Name -->
-    <text x="56" y="156" class="sans" font-size="60" font-weight="900" letter-spacing="-1.6">
-      <tspan fill="#f4f0e9">ZIDAN </tspan><tspan fill="#ddf7bb">KHAINUR</tspan><tspan fill="#a2e2df">.</tspan>
-    </text>
-
-    <!-- Engineering Subtitle -->
-    <text x="56" y="200" class="sans" font-size="18.5" font-weight="400" fill="#c9c3d8">Building resilient enterprise backends, AI-powered web platforms,</text>
-    <text x="56" y="227" class="sans" font-size="18.5" font-weight="400" fill="#c9c3d8">and interactive digital products — from orbit to the abyss.</text>
-
-    <!-- Status & Metadata Pills -->
-    <g transform="translate(56, 260)">
-      <!-- Active Status Pill -->
-      <rect x="0" y="0" width="294" height="36" rx="18" fill="#17102a" stroke="#ddf7bb" stroke-opacity="0.45" stroke-width="1.2" />
-      <circle cx="19" cy="18" r="4.2" fill="#ddf7bb" class="pulse-dot" filter="url(#glow-soft)" />
-      <text x="33" y="22.5" class="mono" font-size="12" font-weight="600" fill="#f4f0e9" letter-spacing="0.3">Backend Engineer Intern @ XLSMART</text>
-
-      <!-- Credentials Pill -->
-      <rect x="308" y="0" width="234" height="36" rx="18" fill="#121c38" stroke="#a2e2df" stroke-opacity="0.4" stroke-width="1.2" />
-      <text x="425" y="22.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#a2e2df" letter-spacing="0.4">2× SINTA 3 • BNSP Certified</text>
-
-      <!-- Location Pill -->
-      <rect x="556" y="0" width="118" height="36" rx="18" fill="#161124" stroke="#f4f0e9" stroke-opacity="0.2" stroke-width="1" />
-      <text x="615" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#c0bacd" letter-spacing="0.8">ID // UTC+7</text>
+    <!-- Left Editorial Content -->
+    <!-- Handwritten Eyebrow -->
+    <g transform="translate(62, 60) rotate(-3.5)">
+      <text x="0" y="0" class="hand" font-size="28" fill="#FFD23F">hey, i&apos;m</text>
     </g>
 
-    <!-- Right Edge Telemetry Microcopy -->
-    <text x="1232" y="48" text-anchor="end" class="mono" font-size="11" letter-spacing="1.8" fill="#a8a1b8">ALT +10,000 KM  //  ORBIT</text>
-    <text x="1232" y="330" text-anchor="end" class="mono" font-size="11" letter-spacing="1.8" fill="#a8a1b8">JAVA • GO • NEXT.JS • AI</text>
-    <text x="56" y="330" class="mono" font-size="11" letter-spacing="1.6" fill="#8f86a6">AHMAD FAUZIDAN YAHYA KHAINUR  //  @ZIDANKHAINUR2</text>
+    <!-- 3D Extruded Display Title: zidan / khainur -->
+    <g>
+      <!-- Extrusion Layers (#A996FF) -->
+      <text x="68" y="146" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">zidan</text>
+      <text x="66" y="144" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">zidan</text>
+      <text x="64" y="142" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">zidan</text>
+      <text x="62" y="140" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">zidan</text>
+      <text x="60" y="138" class="display" font-size="82" letter-spacing="-1.5" fill="#FFF6E5" stroke="#15112B" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill">zidan</text>
 
-    <!-- Bottom Narrative Gradient Bar -->
-    <rect x="0" y="357" width="1280" height="3" fill="url(#accent-bar)" />
+      <text x="68" y="220" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">khainur</text>
+      <text x="66" y="218" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">khainur</text>
+      <text x="64" y="216" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">khainur</text>
+      <text x="62" y="214" class="display" font-size="82" letter-spacing="-1.5" fill="#A996FF">khainur</text>
+      <text x="60" y="212" class="display" font-size="82" letter-spacing="-1.5" fill="#FFF6E5" stroke="#15112B" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill">khainur</text>
+    </g>
 
-    <!-- Outer Crisp Hairline Frame -->
-    <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="17.25" fill="none" stroke="#f4f0e9" stroke-opacity="0.14" stroke-width="1.5" />
+    <!-- Full Name Subtitle -->
+    <text x="62" y="246" class="mono" font-size="13.5" fill="#B9B3D6" letter-spacing="0.4">ahmad fauzidan yahya khainur</text>
+
+    <!-- Terminal Status Line -->
+    <g transform="translate(60, 262)">
+      <rect x="0" y="0" width="388" height="40" rx="12" fill="#0D0C12" fill-opacity="0.76" stroke="#A996FF" stroke-opacity="0.55" stroke-width="2" />
+      <circle cx="21" cy="20" r="5" fill="#FFD23F" class="pulse-dot" />
+      <text x="38" y="24.5" class="mono" font-size="13.5" fill="#FFF6E5">fullstack web developer <tspan fill="#FFD23F" font-weight="700">@ xlsmart</tspan></text>
+    </g>
+
+    <!-- Tactile Highlight Keycaps Row -->
+    <g transform="translate(60, 316)">
+      <!-- Keycap 1: GPA -->
+      <rect x="0" y="4" width="176" height="34" rx="10" fill="#A996FF" />
+      <rect x="0" y="0" width="176" height="34" rx="10" fill="url(#key-yellow-dark)" stroke="#15112B" stroke-width="2.5" />
+      <text x="88" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#15112B">3.92 GPA · UNSIKA</text>
+
+      <!-- Keycap 2: Projects -->
+      <rect x="190" y="4" width="132" height="34" rx="10" fill="#A996FF" />
+      <rect x="190" y="0" width="132" height="34" rx="10" fill="url(#key-cream-dark)" stroke="#15112B" stroke-width="2.5" />
+      <text x="256" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#15112B">7 Projects</text>
+
+      <!-- Keycap 3: SINTA Papers -->
+      <rect x="336" y="4" width="154" height="34" rx="10" fill="#A996FF" />
+      <rect x="336" y="0" width="154" height="34" rx="10" fill="url(#key-pink-dark)" stroke="#15112B" stroke-width="2.5" />
+      <text x="413" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#15112B">3 SINTA Papers</text>
+    </g>
+
+    <!-- Outer Ink Frame -->
+    <rect x="4" y="4" width="1272" height="394" rx="24" fill="none" stroke="#15112B" stroke-width="4" />
   </g>
 </svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 44" width="1280" height="44" role="img" aria-label="Animated Paw Trail">
+  <defs>
+    <g id="paw-dark" fill="#A996FF">
+      <ellipse cx="12" cy="16" rx="5" ry="4.2" />
+      <circle cx="6.2" cy="10.5" r="2.1" />
+      <circle cx="9.8" cy="6.8" r="2.1" />
+      <circle cx="14.2" cy="6.8" r="2.1" />
+      <circle cx="17.8" cy="10.5" r="2.1" />
+    </g>
+    <style>
+      .s1 { animation: step 2.4s ease-in-out 0.0s infinite; }
+      .s2 { animation: step 2.4s ease-in-out 0.3s infinite; }
+      .s3 { animation: step 2.4s ease-in-out 0.6s infinite; }
+      .s4 { animation: step 2.4s ease-in-out 0.9s infinite; }
+      .s5 { animation: step 2.4s ease-in-out 1.2s infinite; }
+      .s6 { animation: step 2.4s ease-in-out 1.5s infinite; }
+      .s7 { animation: step 2.4s ease-in-out 1.8s infinite; }
+      @keyframes step {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.95; }
+      }
+    </style>
+  </defs>
+  <line x1="20" y1="22" x2="1260" y2="22" stroke="#A996FF" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="6 10" />
+  <g transform="translate(88, 6) rotate(80 14 14) scale(1.15)" class="s1"><use href="#paw-dark" /></g>
+  <g transform="translate(268, 12) rotate(100 14 14) scale(1.15)" class="s2"><use href="#paw-dark" /></g>
+  <g transform="translate(448, 6) rotate(80 14 14) scale(1.15)" class="s3"><use href="#paw-dark" /></g>
+  <g transform="translate(628, 12) rotate(100 14 14) scale(1.15)" class="s4"><use href="#paw-dark" /></g>
+  <g transform="translate(808, 6) rotate(80 14 14) scale(1.15)" class="s5"><use href="#paw-dark" /></g>
+  <g transform="translate(988, 12) rotate(100 14 14) scale(1.15)" class="s6"><use href="#paw-dark" /></g>
+  <g transform="translate(1168, 6) rotate(80 14 14) scale(1.15)" class="s7"><use href="#paw-dark" /></g>
+</svg>

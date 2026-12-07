@@ -1,47 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 124" width="1280" height="124" role="img" aria-label="From Orbit to the Abyss — Open for Collaboration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 220" width="1280" height="220" role="img" aria-label="Say Hi — Got a project? A bug to catch?">
   <defs>
     <clipPath id="footer-clip-light">
-      <rect width="1280" height="124" rx="16" />
+      <rect x="4" y="4" width="1272" height="204" rx="22" />
     </clipPath>
-    <linearGradient id="seabed-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#eaf2f6" />
-      <stop offset="55%" stop-color="#eef5f3" />
-      <stop offset="100%" stop-color="#f1f3ee" />
-    </linearGradient>
-    <linearGradient id="top-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0e7490" stop-opacity="0" />
-      <stop offset="30%" stop-color="#0e7490" stop-opacity="0.75" />
-      <stop offset="70%" stop-color="#2d6a4f" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#2d6a4f" stop-opacity="0" />
-    </linearGradient>
+
+    <pattern id="stripes-light" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="28" height="56" fill="#FFD23F" />
+      <rect x="28" width="28" height="56" fill="#FFDC63" />
+    </pattern>
+
+    <pattern id="scallop-light" width="36" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="0" r="12" fill="#F1E8FF" stroke="#15112B" stroke-width="2" />
+    </pattern>
+
+    <radialGradient id="peek-fur-light" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#34304A" />
+      <stop offset="55%" stop-color="#16141F" />
+      <stop offset="100%" stop-color="#0D0C12" />
+    </radialGradient>
+
     <style>
-      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      .wave-a { animation: driftA 9s ease-in-out infinite; }
-      .wave-b { animation: driftB 12s ease-in-out infinite; }
-      @keyframes driftA {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(-28px); }
+      .display { font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-weight: 900; }
+      .hand { font-family: 'Segoe Print', 'Comic Sans MS', 'Bradley Hand', 'Chalkboard SE', cursive; font-style: italic; font-weight: 700; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .blink {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blink 4.5s infinite;
       }
-      @keyframes driftB {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(24px); }
+      @keyframes blink {
+        0%, 94%, 100% { transform: scaleY(1); }
+        97% { transform: scaleY(0.08); }
       }
     </style>
   </defs>
 
+  <!-- Tactile Deep-Ink Offset Shadow -->
+  <rect x="4" y="12" width="1272" height="204" rx="22" fill="#15112B" />
+
   <g clip-path="url(#footer-clip-light)">
-    <rect width="1280" height="124" fill="url(#seabed-bg)" />
+    <!-- Diagonal Yellow Contact Stripes -->
+    <rect x="4" y="4" width="1272" height="164" fill="url(#stripes-light)" />
 
-    <path class="wave-a" d="M -60 88 Q 160 54 380 86 T 820 82 T 1340 88 L 1340 130 L -60 130 Z" fill="#0e7490" fill-opacity="0.09" />
-    <path class="wave-b" d="M -60 98 Q 220 72 480 96 T 980 92 T 1340 98 L 1340 130 L -60 130 Z" fill="#2d6a4f" fill-opacity="0.08" />
+    <!-- Scalloped Lavender Top Edge -->
+    <rect x="4" y="4" width="1272" height="20" fill="url(#scallop-light)" />
 
-    <rect x="0" y="0" width="1280" height="2.5" fill="url(#top-bar-light)" />
+    <!-- Bottom Deep-Ink Footer Bar -->
+    <rect x="4" y="164" width="1272" height="44" fill="#15112B" />
 
-    <text x="640" y="42" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#0e7490">✦  07 // SEABED — SIGNAL OPEN  ✦</text>
-    <text x="640" y="75" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#151222" letter-spacing="-0.2">From Orbit to the Abyss — Open for Full-Time Roles &amp; Engineering Collaborations</text>
-    <text x="640" y="102" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#355846">zidankhainur2@gmail.com  •  zidankhainur.vercel.app  •  Indonesia</text>
+    <!-- Left Contact Editorial -->
+    <g transform="translate(52, 54) rotate(-2)">
+      <text x="0" y="0" class="hand" font-size="20" fill="#15112B">got a project? a bug to catch?</text>
+    </g>
 
-    <rect x="0.75" y="0.75" width="1278.5" height="122.5" rx="15.25" fill="none" stroke="#0e7490" stroke-opacity="0.22" stroke-width="1.5" />
+    <!-- 3D Extruded "say hi" -->
+    <g>
+      <text x="58" y="128" class="display" font-size="64" letter-spacing="-1" fill="#15112B">say hi</text>
+      <text x="56" y="126" class="display" font-size="64" letter-spacing="-1" fill="#15112B">say hi</text>
+      <text x="54" y="124" class="display" font-size="64" letter-spacing="-1" fill="#15112B">say hi</text>
+      <text x="52" y="122" class="display" font-size="64" letter-spacing="-1" fill="#FFF6E5" stroke="#15112B" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke fill">say hi</text>
+    </g>
+
+    <!-- Email + Hand-Drawn Wavy Lavender Underline -->
+    <g transform="translate(298, 102)">
+      <text x="0" y="0" class="display" font-size="25" fill="#15112B">zidankhainur2@gmail.com</text>
+      <path d="M 0 11 Q 9 5 18 11 T 36 11 T 54 11 T 72 11 T 90 11 T 108 11 T 126 11 T 144 11 T 162 11 T 180 11 T 198 11 T 216 11 T 234 11 T 252 11 T 270 11 T 288 11 T 306 11" fill="none" stroke="#6C55D9" stroke-width="3" stroke-linecap="round" />
+      <text x="0" y="34" class="mono" font-size="12" font-weight="700" fill="#5B5670">open for full-time roles &amp; engineering collaborations ✦</text>
+    </g>
+
+    <!-- Speech Bubble ("meow = hello") -->
+    <g transform="translate(808, 40) rotate(2.5)">
+      <path d="M 18 4 H 156 A 18 18 0 0 1 174 22 V 28 A 18 18 0 0 1 156 46 H 168 L 166 56 L 150 46 H 18 A 18 18 0 0 1 0 28 V 22 A 18 18 0 0 1 18 4 Z" fill="#15112B" />
+      <path d="M 18 0 H 156 A 18 18 0 0 1 174 18 V 24 A 18 18 0 0 1 156 42 H 168 L 166 52 L 150 42 H 18 A 18 18 0 0 1 0 24 V 18 A 18 18 0 0 1 18 0 Z" fill="#FFF6E5" stroke="#15112B" stroke-width="2.5" stroke-linejoin="round" />
+      <text x="87" y="26.5" text-anchor="middle" class="hand" font-size="18" fill="#15112B">meow = hello</text>
+    </g>
+
+    <!-- Peeking Black Cat Mascot -->
+    <g transform="translate(1004, 46) scale(0.84)">
+      <path d="M54 86 L58 18 L108 50 Z M186 86 L182 18 L132 50 Z" fill="#0D0C12" stroke="#0D0C12" stroke-width="10" stroke-linejoin="round" />
+      <path d="M66 72 L68 36 L94 54 Z M174 72 L172 36 L146 54 Z" fill="#FF8FB8" />
+      <ellipse cx="120" cy="112" rx="76" ry="64" fill="url(#peek-fur-light)" />
+      <g class="blink">
+        <circle cx="90" cy="106" r="18" fill="#FFD23F" />
+        <ellipse cx="90" cy="106" rx="5" ry="12" fill="#0D0C12" />
+        <circle cx="150" cy="106" r="18" fill="#FFD23F" />
+        <ellipse cx="150" cy="106" rx="5" ry="12" fill="#0D0C12" />
+        <circle cx="84" cy="98" r="3.6" fill="#FFFFFF" opacity="0.9" />
+        <circle cx="144" cy="98" r="3.6" fill="#FFFFFF" opacity="0.9" />
+      </g>
+      <path d="M113 128 L127 128 L120 135 Z" fill="#FF8FB8" />
+      <path d="M66 124 L28 118 M66 132 L26 134 M174 124 L212 118 M174 132 L214 134" stroke="#6C55D9" stroke-width="2" stroke-linecap="round" />
+      <ellipse cx="70" cy="146" rx="26" ry="14" fill="#16141F" />
+      <ellipse cx="170" cy="146" rx="26" ry="14" fill="#16141F" />
+      <path d="M62 138 V148 M76 138 V148 M162 138 V148 M176 138 V148" stroke="#3A3550" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Bottom Ink Bar Copy -->
+    <text x="46" y="191" class="mono" font-size="12" fill="#FFF6E5">© 2026 ahmad fauzidan yahya khainur</text>
+    <text x="640" y="191" text-anchor="middle" class="mono" font-size="11.5" fill="#B9B3D6">mynameisdannn-portofolio.vercel.app  •  @zidankhainur2</text>
+    <text x="1234" y="191" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD23F">back to the rooftop ↑</text>
+
+    <!-- Crisp Outer Border -->
+    <rect x="4" y="4" width="1272" height="204" rx="22" fill="none" stroke="#15112B" stroke-width="4" />
   </g>
 </svg>

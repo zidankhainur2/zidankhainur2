@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Generate Orbit-to-Abyss telemetry SVGs
+      - name: Generate Night Rooftop telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: zidankhainur2
